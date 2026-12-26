@@ -1,0 +1,32 @@
+MEU TREINO - como colocar no ar
+(os nomes dos menus podem mudar um pouco)
+
+PARTE 1 - PUBLICAR NO GITHUB
+1. Entre em github.com e crie um repositório PÚBLICO, por exemplo "treino".
+2. Em "Add file > Upload files", envie TODOS os arquivos desta pasta (os arquivos soltos, não o zip).
+3. Vá em Settings > Pages. Em "Branch", escolha "main" e "/ (root)" e salve.
+4. Espere alguns minutos. O endereço será https://marceloslyra-png.github.io/treino/
+
+PARTE 2 - GOOGLE DRIVE (uma vez só)
+1. Entre em console.cloud.google.com e crie um projeto "Meu Treino".
+2. Em "APIs e serviços > Biblioteca", ative a "Google Drive API".
+3. Abra "Google Auth Platform" (tela de consentimento): nome "Meu Treino", público "Externo",
+   e depois clique em "Publicar app" (senão só usuários de teste conseguem entrar).
+4. Em "Clientes > Criar cliente", escolha "Aplicativo da Web".
+5. Em "Origens JavaScript autorizadas" coloque: https://marceloslyra-png.github.io
+   (só isso: sem /treino e sem barra no final).
+6. Copie o Client ID. No GitHub, abra config.js, clique no lápis, troque COLE_AQUI_O_CLIENT_ID
+   pelo código (mantendo as aspas) e salve.
+
+PARTE 3 - NO CELULAR
+1. Abra o endereço no Chrome, menu (três pontos) > "Adicionar à tela inicial" > "Instalar".
+2. No app, toque no calendário > "Conectar Google Drive" e entre na sua conta.
+3. A conexão vence em cerca de 1 hora. Para enviar coisas novas depois, toque em Conectar de novo.
+
+SE JÁ USAVA A VERSÃO ANTIGA
+Salve um backup nela e, no app novo, calendário > "Restaurar backup".
+
+CUIDADOS
+- Use em um celular só.
+- As fotos ficam no celular; no Drive vai uma cópia, na pasta "Meu Treino".
+- Foto apagada no app vai para a lixeira do Drive na sincronização seguinte.
